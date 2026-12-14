@@ -6160,3 +6160,84 @@ BRIDGE_PAINEL_3CH_CENAS:
   store: null
   threads: null
   tuya_module: ZTU
+SWITCH_TOUCH_CONNECT_1CH:
+  alt_config_str: null
+  build: true
+  category: switch
+  config_str: tbd1ch;TS0001-CT1;LB1;IC2;SB5u;RC3;M;P0;
+  device_type: router
+  firmware_image_type: 47720
+  human_name: Connect Touch 1CH (1ch_touch_connect)
+  info: ConnectCasa - interruptor touch 4x2 1 canal (linha touch Connect) - FINGERPRINT DE FABRICA 1CH PENDENTE (manufacturer provisorio tbd1ch)
+  mcu: TLSR8258
+  mcu_family: Telink
+  neutral: required
+  old_manufacturer_names: null
+  old_zb_models: null
+  output: relay
+  override_z2m_device: null
+  power: mains
+  status: in_progress
+  stock_converter_manufacturer: Tuya
+  stock_converter_model: TS0001
+  stock_image_type: 54179
+  stock_manufacturer_id: 4417
+  stock_manufacturer_name: _TZ3000_tbd1ch
+  stock_model_name: TS0001
+  store: null
+  threads: null
+  tuya_module: ZT3L
+SWITCH_TOUCH_CONNECT_2CH:
+  alt_config_str: null
+  build: true
+  category: switch
+  config_str: l9brjwau;TS0002-CT2;LB1;IC2;IC4;SB5u;RC3;SB4u;RD2;M;P0;
+  device_type: router
+  firmware_image_type: 47721
+  human_name: Connect Touch 2CH (2ch_touch_connect)
+  info: ConnectCasa - interruptor touch 4x2 2 canais (linha touch Connect, ex TS0002-BSDB) - manufacturer l9brjwau provisorio
+  mcu: TLSR8258
+  mcu_family: Telink
+  neutral: required
+  old_manufacturer_names: null
+  old_zb_models: null
+  output: relay
+  override_z2m_device: null
+  power: mains
+  status: in_progress
+  stock_converter_manufacturer: Tuya
+  stock_converter_model: TS0002
+  stock_image_type: 54179
+  stock_manufacturer_id: 4417
+  stock_manufacturer_name: _TZ3000_l9brjwau
+  stock_model_name: TS0002
+  store: null
+  threads: null
+  tuya_module: ZT3L
+SWITCH_TOUCH_CONNECT_3CH:
+  alt_config_str: null
+  build: true
+  category: switch
+  config_str: njgrxsrf;TS0003-CT3;LB1;IC2;ID7;IC4;SB5u;RC3;SB7u;RD2;SB4u;RC0;M;P0;
+  device_type: router
+  firmware_image_type: 47722
+  human_name: Connect Touch 3CH (3ch_touch_connect)
+  info: ConnectCasa - interruptor touch 4x2 3 canais (linha touch Connect, _TZ3000_njgrxsrf)
+  mcu: TLSR8258
+  mcu_family: Telink
+  neutral: required
+  old_manufacturer_names: null
+  old_zb_models: null
+  output: relay
+  override_z2m_device: null
+  power: mains
+  status: in_progress
+  stock_converter_manufacturer: Tuya
+  stock_converter_model: TS0003
+  stock_image_type: 54179
+  stock_manufacturer_id: 4417
+  stock_manufacturer_name: _TZ3000_njgrxsrf
+  stock_model_name: TS0003
+  store: null
+  threads: null
+  tuya_module: ZT3L

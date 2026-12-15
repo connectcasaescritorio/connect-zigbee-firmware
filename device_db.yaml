@@ -6164,11 +6164,11 @@ SWITCH_TOUCH_CONNECT_1CH:
   alt_config_str: null
   build: true
   category: switch
-  config_str: tbd1ch;TS0001-CT1;LB1;IC2;SB5u;RC3;M;P0;
+  config_str: connect1;TS0001-CT1;LB1;ID7;SB7u;RC3;M;P0;
   device_type: router
   firmware_image_type: 47720
   human_name: Connect Touch 1CH (1ch_touch_connect)
-  info: ConnectCasa - interruptor touch 4x2 1 canal (linha touch Connect) - FINGERPRINT DE FABRICA 1CH PENDENTE (manufacturer provisorio tbd1ch)
+  info: ConnectCasa - interruptor touch 4x2 1 canal (linha touch Connect) - tecla B7, config validada (connect1)
   mcu: TLSR8258
   mcu_family: Telink
   neutral: required

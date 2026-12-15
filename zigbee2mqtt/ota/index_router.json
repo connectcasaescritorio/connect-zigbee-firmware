@@ -822,5 +822,33 @@
       "_TZ3000_njgrxsrf",
       "njgrxsrf"
     ]
+  },
+  {
+    "fileName": "tlc_switch-1.9.66-2fbdbff.zigbee",
+    "fileVersion": 426127360,
+    "fileSize": 197826,
+    "url": "https://github.com/connectcasaescritorio/connect-zigbee-firmware/raw/refs/heads/main/bin/router/SWITCH_TOUCH_CONNECT_1CH/tlc_switch-1.9.66-2fbdbff.zigbee",
+    "imageType": 47720,
+    "manufacturerCode": 4417,
+    "sha512": "4e111a35fce3b5bdc2985e6caecac85dfc7683a5052bb75fbaa26a0854e86e40224a8e37ae4b840e7629da2028f3b99a3c98db648e52891db42596f4a1c7bc9d",
+    "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "manufacturerName": [
+      "_TZ3000_tbd1ch",
+      "connect1"
+    ]
+  },
+  {
+    "fileName": "tlc_switch-1.9.66-2fbdbff-from_tuya.zigbee",
+    "fileVersion": 4294967295,
+    "fileSize": 197826,
+    "url": "https://github.com/connectcasaescritorio/connect-zigbee-firmware/raw/refs/heads/main/bin/router/SWITCH_TOUCH_CONNECT_1CH/tlc_switch-1.9.66-2fbdbff-from_tuya.zigbee",
+    "imageType": 54179,
+    "manufacturerCode": 4417,
+    "sha512": "84372d46e1f712c9f66200b86d22d5d1f417cba2e0b91729e1df03cc78afb12cfb017e43638f9a8f2d07489d6b86722c68e255d30c6886723422b59ac7845dd3",
+    "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "manufacturerName": [
+      "_TZ3000_tbd1ch",
+      "connect1"
+    ]
   }
 ]

@@ -431,5 +431,19 @@
       "_TZ3000_njgrxsrf",
       "njgrxsrf"
     ]
+  },
+  {
+    "fileName": "tlc_switch-1.9.66-2fbdbff-forced.zigbee",
+    "fileVersion": 4294967295,
+    "fileSize": 197826,
+    "url": "https://github.com/connectcasaescritorio/connect-zigbee-firmware/raw/refs/heads/main/bin/router/SWITCH_TOUCH_CONNECT_1CH/tlc_switch-1.9.66-2fbdbff-forced.zigbee",
+    "imageType": 47720,
+    "manufacturerCode": 4417,
+    "sha512": "084d46d6d5f2329a196af8c6e0f4d65df600d1407942f51e3f1bb3183fb57b3ece3fa525f9a35bcabc6ec9f619505924383616d7a45b3f013f00a7a20af01aa3",
+    "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "manufacturerName": [
+      "_TZ3000_tbd1ch",
+      "connect1"
+    ]
   }
 ]

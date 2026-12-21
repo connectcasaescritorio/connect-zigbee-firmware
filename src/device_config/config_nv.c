@@ -41,7 +41,7 @@ void device_config_write_to_nv() {
 void device_config_read_from_nv() {
     hal_nvm_status_t st = 0;
 
-    // Se a config COMPILADA for do dimmer (-BD) ou do touch 4 canais (-B4),
+    // Se a config COMPILADA for do dimmer (-BD) ou das pontes touch (-B4/-B6/-B8),
     // ignora a NVM e usa SEMPRE a compilada. Contorna NVM presa com config
     // antiga (ex.: peca de 4 canais que veio gravada como 6 canais).
     {
@@ -49,7 +49,9 @@ void device_config_read_from_nv() {
         const char *p = d;
         int force_compiled = 0;
         while (*p) {
-            if (p[0]=='-' && p[1]=='B' && (p[2]=='D' || p[2]=='4')) {
+            if (p[0]=='-' && p[1]=='B' && (p[2]=='D' || p[2]=='4' || p[2]=='6' || p[2]=='8')) {
+                // -B4/-B6/-B8 (pontes touch 4/6/8ch) e -BD (dimmer): NVM de
+                // multi-canal costuma travar, entao forca a config compilada.
                 force_compiled = 1;
                 break;
             }

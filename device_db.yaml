@@ -6268,3 +6268,30 @@ SWITCH_CLICK_NOVA_DIGITAL_6CH:
   store: null
   threads: null
   tuya_module: ZT3L
+SWITCH_CLICK_NOVA_DIGITAL_3CH:
+  alt_config_str: null
+  build: true
+  category: board
+  config_str: aracgljk;TS0003-SA3W;LA0i;SB6u;RC2;IA1i;SC0u;RC3;IC4i;SD7u;RD2;IC1i;M;
+  device_type: router
+  firmware_image_type: 47731
+  human_name: Nova Digital Click 3CH (3ch_click_nova_digital)
+  info: ConnectCasa - Nova Digital Click/Safira SA-3 3 canais (ZTU SoC direto) - pinout herdado do SA-4W (confirmar)
+  mcu: TLSR8258
+  mcu_family: Telink
+  neutral: required
+  old_manufacturer_names: null
+  old_zb_models: null
+  output: relay
+  override_z2m_device: null
+  power: mains
+  status: in_progress
+  stock_converter_manufacturer: Nova Digital
+  stock_converter_model: SA-3
+  stock_image_type: 2050
+  stock_manufacturer_id: 4417
+  stock_manufacturer_name: _TZ3000_aracgljk
+  stock_model_name: TS0003
+  store: null
+  threads: null
+  tuya_module: ZTU

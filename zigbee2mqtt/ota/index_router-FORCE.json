@@ -445,5 +445,19 @@
       "_TZ3000_tbd1ch",
       "connect1"
     ]
+  },
+  {
+    "fileName": "tlc_switch-1.9.67-569e08b-forced.zigbee",
+    "fileVersion": 4294967295,
+    "fileSize": 197842,
+    "url": "https://github.com/connectcasaescritorio/connect-zigbee-firmware/raw/refs/heads/main/bin/router/SWITCH_CLICK_NOVA_DIGITAL_6CH/tlc_switch-1.9.67-569e08b-forced.zigbee",
+    "imageType": 47730,
+    "manufacturerCode": 4417,
+    "sha512": "be5833a86491a18bace75a7c1b38132fd06a579678184903eee5de66cb0fed519e134ec9278f1e3c96986c1c10ad251ee48ab5d1218f6a938d7eb3471d44bc20",
+    "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "manufacturerName": [
+      "_TZE28C1000000_b9mnrboq",
+      "b9mnrboq"
+    ]
   }
 ]

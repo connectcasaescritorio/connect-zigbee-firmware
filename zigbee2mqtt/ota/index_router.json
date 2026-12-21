@@ -880,20 +880,6 @@
     ]
   },
   {
-    "fileName": "tlc_switch-1.9.67-0bb7401.zigbee",
-    "fileVersion": 426192896,
-    "fileSize": 197858,
-    "url": "https://github.com/connectcasaescritorio/connect-zigbee-firmware/raw/refs/heads/main/bin/router/SWITCH_CLICK_NOVA_DIGITAL_3CH/tlc_switch-1.9.67-0bb7401.zigbee",
-    "imageType": 47731,
-    "manufacturerCode": 4417,
-    "sha512": "92fbd02b210f1ce7b2e3725360c523020d0767c72fb7f399b67d7f6b50efaa2818c71cb7f5527ee2097cc388278277a9aa7523cb5e60a1cd00746545ab54ae05",
-    "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-    "manufacturerName": [
-      "_TZ3000_aracgljk",
-      "aracgljk"
-    ]
-  },
-  {
     "fileName": "tlc_switch-1.9.67-0bb7401-from_tuya.zigbee",
     "fileVersion": 4294967295,
     "fileSize": 197858,
@@ -901,6 +887,34 @@
     "imageType": 2050,
     "manufacturerCode": 4417,
     "sha512": "a8d2256772cfd4640367a2adeb1f388c8047641e055dd6530fa18d4ed29ae62f60e515462c5686a0728eb10c896f1fd2e0ec2c94d736781ac57a7c332b652f22",
+    "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "manufacturerName": [
+      "_TZ3000_aracgljk",
+      "aracgljk"
+    ]
+  },
+  {
+    "fileName": "tlc_switch-1.9.67-0b8ee38.zigbee",
+    "fileVersion": 426192896,
+    "fileSize": 197858,
+    "url": "https://github.com/connectcasaescritorio/connect-zigbee-firmware/raw/refs/heads/main/bin/router/SWITCH_CLICK_NOVA_DIGITAL_3CH/tlc_switch-1.9.67-0b8ee38.zigbee",
+    "imageType": 47731,
+    "manufacturerCode": 4417,
+    "sha512": "8c4323559e5a16743946eece621cdf81ed293e383b3d86c8a3f8f22a8c008592794ed7e1d831959a447b7f7fcfa9804c2a013b707800325d5d1d3f1ad3023afd",
+    "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+    "manufacturerName": [
+      "_TZ3000_aracgljk",
+      "aracgljk"
+    ]
+  },
+  {
+    "fileName": "tlc_switch-1.9.67-0b8ee38-from_tuya.zigbee",
+    "fileVersion": 4294967295,
+    "fileSize": 197858,
+    "url": "https://github.com/connectcasaescritorio/connect-zigbee-firmware/raw/refs/heads/main/bin/router/SWITCH_CLICK_NOVA_DIGITAL_3CH/tlc_switch-1.9.67-0b8ee38-from_tuya.zigbee",
+    "imageType": 54179,
+    "manufacturerCode": 4417,
+    "sha512": "a6b794e8d87891651d4f35d718519089b78b7f85ce0c76efe4eb0436a766a49a0c42871a4aa168b7c5d0852e1e22701e64adb08a6054da559373710a3354f36c",
     "otaHeaderString": "Telink OTA Image\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_aracgljk",
